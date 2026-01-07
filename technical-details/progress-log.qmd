@@ -1,0 +1,46 @@
+---
+title: "Progress log"
+---
+
+**T: 11-17-2025**
+
+- Research concept and start pulling raw data
+
+**S: 11-22-2025**
+
+- Convert all API data into a dataframe
+- Code and finish annotating data collection section
+- Merge all data sets together in data cleaning section
+
+**S: 11-29-2025**
+
+- Finish dealing with missing values in data set
+- Fix incorrect data types
+- Address normalization of data
+- Univariate, bivariate, and feature pairing EDA visuals
+
+**T: 12-04-2025**
+
+- Deal with outliers, additional normalizations, and transformations
+- Complete PCA unsupervised learning
+
+**F: 12-05-2025**
+
+- Complete t-SNE and K-means unsupervised learning
+
+**S: 12-06-2025**
+
+- Complete DBSCAN and hierarchical unsupervised learning
+- Complete binary and multi-class classification supervised learning
+- Complete running statistical tests
+
+**S: 12-07-2025**
+
+- Complete regression supervised learning
+- Polish technical report section
+
+**M: 12-08-2025**
+
+- Write non-technical report
+- Polish landing page
+- Write limitations and challenges section

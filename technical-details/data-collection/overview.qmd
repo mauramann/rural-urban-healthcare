@@ -1,0 +1,11 @@
+# Overview
+
+In this section, I outline the process I underwent to perform my data collection. The goal was to make sure I collected enough features (both numerical and categorical) and individual observations to later on perform high-quality machine learning that answered my key research questions.
+
+Starting with an abundance of relevant data is important for every downstream step after the data collection. Further steps such as data cleaning will only be as useful in the analysis as what is initally collected. 
+
+My objectives were to collect an abundance of observations (>1,000) such that I would have a lot of data to work with in my learning models even if I had to eliminate some observations in the later data cleaning phase. I also wanted to make sure I collected my key binary classifier that my research question surrounded as well as accompanying socioeconomic features that could provide new insights into my topic.
+
+
+
+

@@ -1,0 +1,59 @@
+---
+title: "Exploring Gaps in US Rural Healthcare"
+bibliography: reference.bib
+---
+
+## About Me
+
+Hello! My name is Maura Mann and I'm a first-year graduate student at Georgetown University studying Data Science & Analytics. I'm originally from northern Virginia and went to the University of Virginia for my undergraduate degree where I studied Global Security & Justice. After graduating, I moved to Madison, Wisconsin where I worked in healthcare technology before coming to Georgetown.
+
+I'm an avid hiker, reality television show consumer, and tea drinker. Outside of my studies, you would find me at the National Mall on Sundays for my kickball team's weekly game or with my family on Thursdays checking out a new place to eat in Tysons Corner.
+
+A personal goal is to one day visit all 50 states in the US. In the past year I added two to the list: Missouri and West Virginia!
+
+![London Eye, UK](data/raw-data/IMG_7990.png){width=50%}
+
+## Introduction
+
+In this website, you will see a comprehensive data science project exploring the state of healthcare in urban and rural areas of the United States. Under the Report tab is the final non-technical report discussing the findings from the study. Clicking on the technical details drop-down will showcase all of the different technical parts of the study in order of how they were completed.
+
+## Data Science Questions
+
+This study aims to answer the following research questions:
+
+- Is there a relationship between whether an area is urban or rural and the socioeconomic status of that area?
+- Do urban areas have higher quality hospitals?
+- Are critical access hospitals more often in urban areas? Are they associated with lower quality healthcare metrics?
+- Do rural areas have more unmet healthcare needs?
+- Are urban hospitals more likely to deliver timely patient care?
+
+## Motivation
+
+While working in the healthcare field, I worked with rural hospital systems everyday. I often saw their struggles whether that be getting enough resources to stay running, attracting physicians to their center, managing a large population with limited staff, or supporting patients that needed highly specialized care. This was a project topic I was always interested in exploring based on my experience that I also knew nothing about before I started working in the industry. I want to draw attention to this topic and the real gaps that health centers experience based on where they are operating.
+
+![Ira Davenport Memorial Hospital](data/raw-data/IMG_0352.png){width=50%}
+
+Fun fact: I took this photo when visiting a rural area hospital, which was only hospital within about an hour's drive!
+
+## Key Topics
+
+The key topics I am exploring include:
+
+- Hospital Area: Urban vs Rural
+- Hospital Type: Acute Care, Critical Access, Veterans Administration
+- Hospital Metrics: Timely Care, Safety Adherence, Readmission Standards, Mortality Measures, Rating
+- Health Determinants: Housing Stress, Unemployment, Uninsured
+- Area Health Metrics: Preventable Hospital Stays, Poor Physical Health, Unmet Needs
+
+## Literature review
+
+Before diving into the study, it's important to research studies that have been completed before on this topic and summarize their findings.
+
+In the study titled "Evaluating the accessibility and equity of urban health resources based on multi-source big data in high-density city", Xing, Chen, Liu, and He conclude that groups of people with lower economic status have less access to health resources. They employed geospatial modeling techniques to develop suggestions for closing the gap in highly populated cities [@xing2024evaluating]. 
+
+Similarly, in a study titled "A qualitative study of rural healthcare providers’ views of social, cultural, and programmatic barriers to healthcare access", Coombs, Campbell, and Caringi conclude that time constraints and a lack of proper resources disproprotionately affect rural health systems more. They arrived at this conclusion by conducting interviews of 12 healthcare providers who practiced in the state of Montana and summarizing key themes [@coombs2022qualitative].
+
+Looking specifically at health disparities in a study titled "Overcoming the triad of rural health disparities: How local culture, lack of economic opportunity, and geographic location instigate health disparities", Thomas, DiClemente, and Snell conclude that the lack of employment opportunities in rural areas contributes to these places having more disparities and therefore less access to healthcare. They investigated three rural counties in Georgia and HPV cancer-prevention that was being performed in order to see the relationship between culture, economy, and location in rural areas of the United States [@thomas2014overcoming].
+
+From these previous studies, I can see some initial themes of what I'm going to be looking into, which provides a good foundation for my study going forward.
+

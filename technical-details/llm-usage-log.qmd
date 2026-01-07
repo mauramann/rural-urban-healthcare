@@ -1,0 +1,14 @@
+---
+title: "LLM usage log"
+---
+
+LLM tools were used in the following way for the tasks below:
+
+## Brainstorming
+
+* To understand how unsupervised learning could provide insights into the collected data
+* Break down machine learning concepts that I needed additional explanation for
+
+## Code: 
+
+* Provide explanatory documentation for code

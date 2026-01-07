@@ -1,0 +1,35 @@
+# Final Report
+
+## Introduction
+
+Working in rural healthcare was a recent part of my life before I started my masters program at Georgetown. While I was working in that space, I learned a lot about healthcare accessbility, quality, and resource abundance. I personally witnessed the slow shutdown of a critical access hospital in western New York, which was the only hospital for miles in a local small community. I began to understand how important hospitals were to have in those area, but also how difficult it was to keep them running in less advantaged areas. Thus, in this study I explore the relationship between rural areas and the of quality healthcare.
+
+## Objective
+
+The question I wanted to answer was whether rural hospitals were more likely to be in areas with worse social determinants of health. These include the socioeconomic conditions that affect one's health. I also had a few sub-questions off of this that I was interested in exploring such as whether urban areas had higher quality hospitals as defined through the Centers for Medicare & Medicaid Services and whether rural areas with hospitals still had higher levels of unmet healthcare needs.
+
+## Key Findings
+
+In my study, I found that factors such as percentage of individuals in poor physical health and facing housing stress were main indicators used to predict whether a hospital was in a rural area. Rural area hospitals also tended to have lower timely care measures, indicating they weren't as fast to deliver patient care compared to urban area hospitals. Critical Access hospitals made up a significant portion of rural hospitals in the study, which were also found to be located in areas with some of the highest unmet healthcare needs.
+
+![Physical Health Disparities](../data/raw-data/physical_health.png){width=50%}
+
+## Methodology Overview
+
+I analyzed 2,496 hospitals in the United States and all of the associated zip codes the hospitals were located in. Every hospital was categorized as either urban or rural based on their zip code. Additional socioeconomic information was matched to the hospitals by their zip codes as well. Every variable in the data set was explored individually and then together as an entire data set. Some of the variables related to the hospitals that were measured included the hospital's overall rating, the number of timely care measures they had, and the number of quality safety metrics they had. Some of the socioeconomic variables that were explored included the percentage of individuals without health insurance, the percentage of individuals facing unemployment, and the population size of the area.
+
+## Societal Impacts
+
+Overall, this study highlights the disparity between urban and rural healthcare. 60 million Americans live in rural areas in the United States and they all need access to quality healthcare (America Counts Staff). Rural hospitals need resources to give care and stay running for those that would otherwise not be able to access it.
+
+The downside to rural hospitals not being able to help local communities is that people will have to travel longer distances to receive care, potentially putting their health at risk. It's important that federal and state governments invest in rural health and understand how vital they are for isolated areas.
+
+![Timely Care Disparities](../data/raw-data/timely_care.png){width=50%}
+
+## Conclusion
+
+In conclusion, this study found that rural area hospitals not only tend to be associated with lower quality hospital metrics, but also worse-off socioeconomic areas. The combination can mean many people struggle to get quality care on-time and that hospitals struggle with dwindling resources and meeting safety and readmission standards. Spreading the word on the needs of rural health hospitals will help governing bodies understand that they need more support to meet the needs of the people who go to them.
+
+## Sources
+
+America Counts Staff. "One in Five Americans Live in Rural Areas." *census.gov*, United States Census Bureau, 9 August 2017, https://www.census.gov/library/stories/2017/08/rural-america.html.

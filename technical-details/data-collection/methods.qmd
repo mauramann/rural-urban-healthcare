@@ -1,0 +1,5 @@
+# Methods
+
+I knew from my data question formulation that I wanted a binary classifier in my data set to be whether or not an individual observation (hospital in this case) was located in a rural or urban area. I therefore found a data set where I could extract that categorical variable based on the Rural-Urban Commuting Area Score assigned to a zip code by the U.S. Department of Agriculture. I also knew that I needed a comprehensive data set of socioeconomic data that focused on unmet needs of each zip code. I was able to find this data through the Health Resources and Services Administration. Both of these data sets were downloadable from their respective government sites, so there was no need to employ any scraping techniques.
+
+All of my hospital information was collected through the Centers for Medicaid & Medicare Services Hospital General Information API. Using the API url for the data and the requests python library, I was able to directly get the data in json format through http requests and then turn the information into a usable data frame.
